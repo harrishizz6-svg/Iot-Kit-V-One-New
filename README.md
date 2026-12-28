@@ -5,12 +5,12 @@ In accordance with the new feature release by ViTrox, Cyton Technologies grab th
 
 - `Examples/` - the numbered example projects, each in its own folder so it opens directly in the Arduino IDE
 - `Workflow Code/` - Python and sensor scripts for V-ONE workflows (alert emails)
-- `VOneMqttClient.cpp` - V-ONE MQTT client library source
+- `VOneMqttClient.cpp`, `VOneMqttClient.h` - V-ONE MQTT client library source
 - `vonesetting.h` - WiFi and V-ONE gateway settings (replace with your own)
 
 | No. | Example |
 | --- | --- |
-| 1 | Not added yet |
+| 1 | [Baby Monitoring](Examples/1_Baby_Monitoring/1_Baby_Monitoring.ino) |
 | 2 | [Mailbox Notifications](Examples/2_Mailbox_Notifications/2_Mailbox_Notifications.ino) |
 | 3 | [Voting System](Examples/3_Voting_System/3_Voting_System.ino) |
 | 4 | [Pet Feeder](Examples/4_Pet_Feeder/4_Pet_Feeder.ino) |
