@@ -4,6 +4,7 @@ In accordance with the new feature release by ViTrox, Cyton Technologies grab th
 ## Repository Layout
 
 - `Examples/` - the numbered example projects, each in its own folder so it opens directly in the Arduino IDE
+- `Workflow Code/` - Python and sensor scripts for V-ONE workflows (alert emails)
 - `VOneMqttClient.cpp` - V-ONE MQTT client library source
 - `vonesetting.h` - WiFi and V-ONE gateway settings (replace with your own)
 
