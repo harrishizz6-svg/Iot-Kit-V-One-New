@@ -1,6 +1,25 @@
 # IoT-Kit-V-One-New
 In accordance with the new feature release by ViTrox, Cyton Technologies grab this opportunity to collaborate and use their IoT platform, V-ONE. Therefore, Cytron has released a set of IoT kits that include libraries, project code, sensor code, and workflow code. These kits are designed to be easy to use and customizable, allowing students and makers to quickly create their own IoT projects.
 
+## Repository Layout
+
+- `Examples/` - the numbered example projects, each in its own folder so it opens directly in the Arduino IDE
+- `VOneMqttClient.cpp` - V-ONE MQTT client library source
+- `vonesetting.h` - WiFi and V-ONE gateway settings (replace with your own)
+
+| No. | Example |
+| --- | --- |
+| 1 | Not added yet |
+| 2 | [Mailbox Notifications](Examples/2_Mailbox_Notifications/2_Mailbox_Notifications.ino) |
+| 3 | [Voting System](Examples/3_Voting_System/3_Voting_System.ino) |
+| 4 | [Pet Feeder](Examples/4_Pet_Feeder/4_Pet_Feeder.ino) |
+| 5 | [Home Security System](Examples/5_Home_Security_System/5_Home_Security_System.ino) |
+| 6 | [Visitor Counter](Examples/6_Visitor_Counter/6_Visitor_Counter.ino) |
+| 7 | [Agriculture](Examples/7_Agriculture/7_Agriculture.ino) |
+| 8 | [Smart Agriculture](Examples/8_Smart_Agriculture/8_Smart_Agriculture.ino) |
+| 9 | [Smart Bedroom](Examples/9_Smart_Bedroom/9_Smart_Bedroom.ino) |
+| 10 | [Smart Kitchen](Examples/10_Smart_Kitchen/10_Smart_Kitchen.ino) |
+
 IoT Kit (NodeMCU ESP32-S)
 The IoT Kit includes a NodeMCU ESP32-S board and a variety of sensors and components that can be used to build IoT projects. The kit also includes libraries and project code (10 example projects) to help get you started.
 
