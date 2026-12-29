@@ -5,10 +5,10 @@
 #include "VOneMqttClient.h"
 
 //define device id
-const char* PIRsensor = "bda7cc3c-84fb-4731-b333-8c3c32c4a6b6";  //Replace with YOUR deviceID for the PIR sensor
+const char* PIRsensor = "652be582-a750-4a0d-a27d-c56c52c7b674";  //Replace this with YOUR deviceID for the PIR sensor
 
 //Used Pins
-const int motionSensor = 22;
+const int motionSensor = 14;     //Left side Maker Port
 
 #define timeSeconds 3
 
@@ -75,6 +75,7 @@ void loop() {
   if (cur - lastMsgTime > INTERVAL) {
     lastMsgTime = cur;
 
+    //Publish telemtry data
     now = millis();
     // Turn off the LED after the number of seconds defined in the timeSeconds variable
     if(startTimer && (now - lastTrigger > (timeSeconds*1000))) {
