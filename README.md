@@ -1,4 +1,4 @@
-# IoT-Kit-V-One-New
+# IoT-Kit-V-One-ESP-32
 In accordance with the new feature release by ViTrox, Cyton Technologies grab this opportunity to collaborate and use their IoT platform, V-ONE. Therefore, Cytron has released a set of IoT kits that include libraries, project code, sensor code, and workflow code. These kits are designed to be easy to use and customizable, allowing students and makers to quickly create their own IoT projects.
 
 ## Repository Layout
